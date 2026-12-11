@@ -3,9 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Franyel Pacheco | Juegos Android y Pa’ que sufras</title>
-  <meta name="description" content="Sitio oficial de Franyel Pacheco, creador de Pa’ que sufras. Descubre el juego de preguntas y retos para adultos, de 2 a 20 jugadores en un móvil Android." />
+  <title>Juegos Android | Impostor Royale y Pa’ que sufras</title>
+  <meta name="description" content="Descubre los juegos Android de FP Games Studio. Encuentra al impostor en Impostor Royale o juega a preguntas y retos con Pa’ que sufras." />
   <link rel="canonical" href="https://franyelpacheco.github.io/" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "@id": "https://franyelpacheco.github.io/#impostor-royale",
+      "name": "Impostor Royale",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.impostor.royale",
+      "publisher": { "@type": "Organization", "name": "FP Games Studio" }
+    }
+  </script>
   <style>
     :root {
       --bg: #0A0A0A;
@@ -17,6 +29,10 @@
       --border: #2A2A35;
     }
     * { box-sizing: border-box; }
+    html { scrollbar-color: var(--accent) var(--bg); scrollbar-width: thin; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--accent); }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
@@ -101,14 +117,17 @@
       </p>
     </section>
 
-    <div class="card">
-      <span class="badge badge-live">En Play Store</span>
-      <h3>Impostor Royale</h3>
-      <p>Juego multijugador de deducción social. Encuentra al impostor antes de que sea demasiado tarde.</p>
+    <section class="card" id="impostor-royale" aria-labelledby="impostor-royale-titulo">
+      <h2 id="impostor-royale-titulo">Impostor Royale para Android</h2>
+      <p>Impostor Royale es un juego de deducción social para jugar con amigos en un solo teléfono. El grupo da pistas sobre una carta secreta y vota para descubrir quién es el impostor.</p>
+      <h3>¿Cómo se juega?</h3>
+      <p>Pasa el teléfono para que cada persona vea su rol en privado. Den pistas de una palabra, debatan y voten por la persona sospechosa.</p>
+      <h3>¿Se puede jugar sin conexión?</h3>
+      <p>Sí. Las partidas son presenciales y funcionan sin conexión. Los anuncios requieren internet.</p>
       <p style="margin-top:10px">
-        <a href="https://play.google.com/store/apps/details?id=com.franyel_pacheco.impostorroyale" target="_blank" rel="noopener noreferrer">Ver en Google Play →</a>
+        <a href="https://play.google.com/store/apps/details?id=com.impostor.royale" target="_blank" rel="noopener noreferrer">Descargar Impostor Royale en Google Play →</a>
       </p>
-    </div>
+    </section>
 
     <h2>Contacto</h2>
     <p>
